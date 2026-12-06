@@ -1,0 +1,75 @@
+[
+    {
+        "reference": "general",
+        "name": "General",
+        "items": [
+            { "parameter_type": { "id": "92f6e3b5-71cf-4ad5-9190-d607da1b0de5", "name": "Building use", "data_type": "string", "choices": ["Office", "Residential", "Education", "Healthcare", "Transport", "Cultural", "Laboratory", "Mixed use", "Hotel", "Data centre"] } },
+            { "parameter_type": { "id": "85145176-67ec-4f01-a4ab-b8aa91234d41", "name": "Design stage", "data_type": "string", "choices": ["Concept", "Developed design", "Technical design", "Construction", "In use"] } },
+            { "parameter_type": { "id": "799a57f7-bf3f-483d-9964-df098f3473e5", "name": "Client", "data_type": "string", "choices": ["Calder & Wren Estates", "Northlight Developments", "Tidewater Housing Trust", "Aldermoor University", "Brightwell Health Partnership", "Fenwick Transit Authority", "Lowen Capital", "Marram Hotels"] } },
+            { "parameter_type": { "id": "c52830fe-f6b8-4698-812a-d1fdfaad778b", "name": "Architect", "data_type": "string", "choices": ["Studio Haldane", "Okafor Lindgren Architects", "Pellow & Voss", "Atelier Marisco", "Thornbury Yates", "Kestrel Works", "Ibarra Studio"] } },
+            { "parameter_type": { "id": "80ebf141-f5ba-48b5-8ac9-36134b192ce9", "name": "Gross internal floor area", "data_type": "number", "unit": "m²", "range": [1500, 120000], "decimals": 0 } },
+            { "parameter_type": { "id": "a65fb115-cb90-47ba-b579-f3ef60c3272c", "name": "Net internal area", "data_type": "number", "unit": "m²", "range": [1100, 95000], "decimals": 0 } },
+            { "parameter_type": { "id": "a149e2cf-b91f-4c06-a8db-958872ad2521", "name": "Storeys above ground", "data_type": "number", "range": [1, 48], "decimals": 0 } },
+            { "parameter_type": { "id": "7adbe0f5-0863-4734-87be-36f2c824c285", "name": "Basement levels", "data_type": "number", "range": [0, 4], "decimals": 0 } },
+            { "parameter_type": { "id": "16705438-6175-435a-bf20-f65153e5cf2a", "name": "Building height", "data_type": "number", "unit": "m", "range": [6, 190], "decimals": 1 } },
+            { "parameter_type": { "id": "54ede60c-c89a-40b1-aacc-b26c080f8f7d", "name": "Floor to floor height", "data_type": "number", "unit": "m", "range": [3, 4.5], "decimals": 2 } },
+            { "parameter_type": { "id": "b6982ea7-5adb-4589-a3e1-3a1e84ac3992", "name": "Occupant density", "data_type": "number", "unit": "m²/person", "range": [6, 14], "decimals": 1 } },
+            { "parameter_type": { "id": "bc93b398-8f04-46c3-8ad1-b83cffecfac7", "name": "Year of completion", "data_type": "number", "range": [2016, 2031], "decimals": 0 } }
+        ]
+    },
+    {
+        "reference": "structure",
+        "name": "Structure",
+        "items": [
+            { "parameter_type": { "id": "ffa92e8d-9fbb-4f1e-97da-2253a8e3c887", "name": "Structural system", "data_type": "string", "choices": ["Steel frame", "Reinforced concrete frame", "Post-tensioned concrete", "Cross-laminated timber", "Composite steel and concrete", "Load-bearing masonry"] } },
+            { "parameter_type": { "id": "e648d378-1807-4d39-94ef-f98842c5a7da", "name": "Foundation type", "data_type": "string", "choices": ["Piled", "Raft", "Pad footings", "Piled raft"] } },
+            { "parameter_type": { "id": "ce3c678a-939f-4ae2-92fd-a733347eedd7", "name": "Grid spacing, primary direction", "data_type": "number", "unit": "m", "range": [6, 12], "decimals": 1 } },
+            { "parameter_type": { "id": "8ff0b328-ba07-4f5b-97a8-3b64e2637cb7", "name": "Grid spacing, secondary direction", "data_type": "number", "unit": "m", "range": [6, 12], "decimals": 1 } },
+            { "parameter_type": { "id": "2d270c7e-17f2-4442-aff2-fc86a591a443", "name": "Structural zone depth", "data_type": "number", "unit": "mm", "range": [350, 900], "decimals": 0 } },
+            { "parameter_type": { "id": "15571665-7c76-48af-9465-deb297099144", "name": "Imposed floor load", "data_type": "number", "unit": "kPa", "range": [2.5, 7.5], "decimals": 1 } },
+            { "parameter_type": { "id": "a16096c1-a8ff-43ca-9510-3c564ab8707c", "name": "Superimposed dead load", "data_type": "number", "unit": "kPa", "range": [0.85, 2.5], "decimals": 2 } }
+        ]
+    },
+    {
+        "reference": "building-services",
+        "name": "Building services",
+        "items": [
+            { "parameter_type": { "id": "4f6e9ed1-d678-4ca0-8459-b7b5d915bf95", "name": "Heating strategy", "data_type": "string", "choices": ["Air source heat pumps", "Ground source heat pumps", "District heating", "Gas boilers", "Electric panel heaters"] } },
+            { "parameter_type": { "id": "84ed2695-a3ea-4995-b948-aee4026d9885", "name": "Cooling strategy", "data_type": "string", "choices": ["Chilled beams", "Fan coil units", "Variable refrigerant flow", "Displacement ventilation", "No mechanical cooling"] } },
+            { "parameter_type": { "id": "736073f4-2ffc-447b-b6fb-b91353d4743f", "name": "Ventilation strategy", "data_type": "string", "choices": ["Mechanical with heat recovery", "Mixed mode", "Natural"] } },
+            { "parameter_type": { "id": "8dbacff8-e5be-4542-a3cf-219d3e183820", "name": "Peak cooling load density", "data_type": "number", "unit": "W/m²", "range": [45, 140], "decimals": 0 } },
+            { "parameter_type": { "id": "8f40da25-531c-4b09-8d25-496e396d6c38", "name": "Peak heating load density", "data_type": "number", "unit": "W/m²", "range": [30, 90], "decimals": 0 } },
+            { "parameter_type": { "id": "16a7212c-4ced-4e75-a3b8-d20573790a65", "name": "Fresh air rate per person", "data_type": "number", "unit": "l/s", "range": [8, 16], "decimals": 1 } },
+            { "parameter_type": { "id": "9ca47ca0-88d0-4542-9700-f36178c5206b", "name": "Lighting power density", "data_type": "number", "unit": "W/m²", "range": [4, 12], "decimals": 1 } },
+            { "parameter_type": { "id": "705b7912-264b-4088-a8db-ecdc08638a86", "name": "Small power density", "data_type": "number", "unit": "W/m²", "range": [10, 30], "decimals": 0 } },
+            { "parameter_type": { "id": "ccefb749-1b19-4e70-8687-b3cb741ad481", "name": "Plant area as share of floor area", "data_type": "number", "unit": "%", "range": [4, 12], "decimals": 1 } },
+            { "parameter_type": { "id": "af6c36be-cdee-4e56-a317-388256d3f1da", "name": "Electrical maximum demand", "data_type": "number", "unit": "kVA", "range": [150, 9000], "decimals": 0 } }
+        ]
+    },
+    {
+        "reference": "sustainability",
+        "name": "Sustainability",
+        "items": [
+            { "parameter_type": { "id": "0258f1db-bd03-43eb-9976-d414adfc5890", "name": "All-electric building", "data_type": "string", "choices": ["Yes", "No"] } },
+            { "parameter_type": { "id": "e3149b7c-3366-492e-bb48-29b4b55eacec", "name": "Certification level", "data_type": "string", "choices": ["Outstanding", "Excellent", "Very good", "Good", "Not assessed"] } },
+            { "parameter_type": { "id": "2069f8c8-92c8-4709-bf51-6179333eb7e2", "name": "Rainwater harvesting", "data_type": "string", "choices": ["Yes", "No"] } },
+            { "parameter_type": { "id": "dd751519-1d95-4b5f-818a-7a33985ca7aa", "name": "Upfront embodied carbon", "data_type": "number", "unit": "kgCO₂e/m²", "range": [350, 950], "decimals": 0 } },
+            { "parameter_type": { "id": "f14dd800-a558-4108-8d13-574349a043b0", "name": "Whole-life embodied carbon", "data_type": "number", "unit": "kgCO₂e/m²", "range": [600, 1500], "decimals": 0 } },
+            { "parameter_type": { "id": "2bc41a8a-5db1-49ee-94e6-264c3191ab06", "name": "Operational energy target", "data_type": "number", "unit": "kWh/m²/yr", "range": [35, 160], "decimals": 0 } },
+            { "parameter_type": { "id": "394ae1aa-4ef3-4a1a-9e4c-d1c2cfe9ba10", "name": "On-site renewable capacity", "data_type": "number", "unit": "kWp", "range": [0, 800], "decimals": 0 } },
+            { "parameter_type": { "id": "75265fe1-e4f8-4fb8-8430-b67946400d69", "name": "Biodiversity net gain", "data_type": "number", "unit": "%", "range": [5, 40], "decimals": 0 } }
+        ]
+    },
+    {
+        "reference": "vertical-transport",
+        "name": "Vertical transport",
+        "items": [
+            { "parameter_type": { "id": "54ea7fa5-f29a-4d5d-afb2-a1d771afcc60", "name": "Passenger lifts", "data_type": "number", "range": [1, 18], "decimals": 0 } },
+            { "parameter_type": { "id": "c00d8099-3b22-4191-b892-a2379d57bc37", "name": "Goods lifts", "data_type": "number", "range": [0, 4], "decimals": 0 } },
+            { "parameter_type": { "id": "c48ab278-3e0e-473f-a526-bb58a2d7e640", "name": "Firefighting lifts", "data_type": "number", "range": [0, 4], "decimals": 0 } },
+            { "parameter_type": { "id": "7c0bacb0-5fe9-4455-ac0b-2a91c1d3b3b3", "name": "Escalators", "data_type": "number", "range": [0, 12], "decimals": 0 } },
+            { "parameter_type": { "id": "051134d7-34ba-497c-99c6-470d2ed866cb", "name": "Passenger lift capacity", "data_type": "number", "unit": "kg", "range": [1000, 2000], "decimals": 0 } },
+            { "parameter_type": { "id": "a13ca198-b81f-4b8e-8cdc-45942adc168e", "name": "Lift design population density", "data_type": "number", "unit": "m²/person", "range": [8, 14], "decimals": 1 } }
+        ]
+    }
+]

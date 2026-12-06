@@ -1,0 +1,50 @@
+services:
+    app:
+        build: .
+        ports:
+            - "${APP_PORT:-8081}:80"
+        environment:
+            APP_NAME: ${APP_NAME:-Fieldmark}
+            APP_ENV: production
+            APP_DEBUG: "false"
+            APP_URL: http://localhost:${APP_PORT:-8081}
+            APP_KEY: ${APP_KEY:-}
+            LOG_CHANNEL: stderr
+            DB_CONNECTION: mysql
+            DB_HOST: db
+            DB_PORT: 3306
+            DB_DATABASE: fieldmark
+            DB_USERNAME: fieldmark
+            DB_PASSWORD: fieldmark
+            SESSION_DRIVER: database
+            CACHE_STORE: database
+            QUEUE_CONNECTION: sync
+        depends_on:
+            db:
+                condition: service_healthy
+        healthcheck:
+            test: ["CMD", "curl", "-fsS", "http://localhost/up"]
+            interval: 10s
+            timeout: 5s
+            retries: 12
+            start_period: 30s
+
+    # Only reachable from the app container; the credentials are throwaway demo values.
+    db:
+        image: mysql:8.4
+        environment:
+            MYSQL_DATABASE: fieldmark
+            MYSQL_USER: fieldmark
+            MYSQL_PASSWORD: fieldmark
+            MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+        volumes:
+            - db-data:/var/lib/mysql
+        healthcheck:
+            test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u$$MYSQL_USER -p$$MYSQL_PASSWORD --silent"]
+            interval: 5s
+            timeout: 5s
+            retries: 24
+            start_period: 20s
+
+volumes:
+    db-data:
